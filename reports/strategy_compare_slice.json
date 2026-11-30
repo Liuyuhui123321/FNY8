@@ -1,0 +1,162 @@
+[
+  {
+    "classes": [
+      {
+        "class": "apple",
+        "gt": 422,
+        "tp": 185,
+        "fp": 976,
+        "fn": 237,
+        "precision": 0.1593,
+        "recall": 0.4384,
+        "f1": 0.2337,
+        "ap50": 0.1082
+      },
+      {
+        "class": "banana",
+        "gt": 174,
+        "tp": 81,
+        "fp": 582,
+        "fn": 93,
+        "precision": 0.1222,
+        "recall": 0.4655,
+        "f1": 0.1935,
+        "ap50": 0.1017
+      },
+      {
+        "class": "grape",
+        "gt": 366,
+        "tp": 192,
+        "fp": 770,
+        "fn": 174,
+        "precision": 0.1996,
+        "recall": 0.5246,
+        "f1": 0.2892,
+        "ap50": 0.1712
+      },
+      {
+        "class": "orange",
+        "gt": 511,
+        "tp": 183,
+        "fp": 684,
+        "fn": 328,
+        "precision": 0.2111,
+        "recall": 0.3581,
+        "f1": 0.2656,
+        "ap50": 0.0992
+      },
+      {
+        "class": "pineapple",
+        "gt": 87,
+        "tp": 38,
+        "fp": 313,
+        "fn": 49,
+        "precision": 0.1083,
+        "recall": 0.4368,
+        "f1": 0.1735,
+        "ap50": 0.0835
+      },
+      {
+        "class": "watermelon",
+        "gt": 76,
+        "tp": 55,
+        "fp": 400,
+        "fn": 21,
+        "precision": 0.1209,
+        "recall": 0.7237,
+        "f1": 0.2072,
+        "ap50": 0.1908
+      }
+    ],
+    "macro_precision": 0.1536,
+    "macro_recall": 0.4912,
+    "macro_f1": 0.2271,
+    "map50": 0.1258,
+    "total_gt": 1636,
+    "total_pred": 4459,
+    "experiment": "E3",
+    "note": "切片推理 320/0.25（原图 640，真正切分）",
+    "avg_elapsed_ms": 72.7,
+    "images": 457
+  },
+  {
+    "classes": [
+      {
+        "class": "apple",
+        "gt": 422,
+        "tp": 200,
+        "fp": 1183,
+        "fn": 222,
+        "precision": 0.1446,
+        "recall": 0.4739,
+        "f1": 0.2216,
+        "ap50": 0.1136
+      },
+      {
+        "class": "banana",
+        "gt": 174,
+        "tp": 86,
+        "fp": 733,
+        "fn": 88,
+        "precision": 0.105,
+        "recall": 0.4943,
+        "f1": 0.1732,
+        "ap50": 0.105
+      },
+      {
+        "class": "grape",
+        "gt": 366,
+        "tp": 205,
+        "fp": 965,
+        "fn": 161,
+        "precision": 0.1752,
+        "recall": 0.5601,
+        "f1": 0.2669,
+        "ap50": 0.1779
+      },
+      {
+        "class": "orange",
+        "gt": 511,
+        "tp": 196,
+        "fp": 797,
+        "fn": 315,
+        "precision": 0.1974,
+        "recall": 0.3836,
+        "f1": 0.2606,
+        "ap50": 0.1044
+      },
+      {
+        "class": "pineapple",
+        "gt": 87,
+        "tp": 44,
+        "fp": 388,
+        "fn": 43,
+        "precision": 0.1019,
+        "recall": 0.5057,
+        "f1": 0.1696,
+        "ap50": 0.0912
+      },
+      {
+        "class": "watermelon",
+        "gt": 76,
+        "tp": 55,
+        "fp": 477,
+        "fn": 21,
+        "precision": 0.1034,
+        "recall": 0.7237,
+        "f1": 0.1809,
+        "ap50": 0.1908
+      }
+    ],
+    "macro_precision": 0.1379,
+    "macro_recall": 0.5236,
+    "macro_f1": 0.2121,
+    "map50": 0.1305,
+    "total_gt": 1636,
+    "total_pred": 5329,
+    "experiment": "E5",
+    "note": "切片推理 320 加放宽阈值",
+    "avg_elapsed_ms": 65.9,
+    "images": 457
+  }
+]

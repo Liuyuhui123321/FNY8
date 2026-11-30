@@ -1,0 +1,242 @@
+[
+  {
+    "classes": [
+      {
+        "class": "apple",
+        "gt": 422,
+        "tp": 143,
+        "fp": 108,
+        "fn": 279,
+        "precision": 0.5697,
+        "recall": 0.3389,
+        "f1": 0.425,
+        "ap50": 0.2655
+      },
+      {
+        "class": "banana",
+        "gt": 174,
+        "tp": 71,
+        "fp": 86,
+        "fn": 103,
+        "precision": 0.4522,
+        "recall": 0.408,
+        "f1": 0.429,
+        "ap50": 0.2907
+      },
+      {
+        "class": "grape",
+        "gt": 366,
+        "tp": 143,
+        "fp": 93,
+        "fn": 223,
+        "precision": 0.6059,
+        "recall": 0.3907,
+        "f1": 0.4751,
+        "ap50": 0.3287
+      },
+      {
+        "class": "orange",
+        "gt": 511,
+        "tp": 164,
+        "fp": 148,
+        "fn": 347,
+        "precision": 0.5256,
+        "recall": 0.3209,
+        "f1": 0.3985,
+        "ap50": 0.2424
+      },
+      {
+        "class": "pineapple",
+        "gt": 87,
+        "tp": 30,
+        "fp": 23,
+        "fn": 57,
+        "precision": 0.566,
+        "recall": 0.3448,
+        "f1": 0.4286,
+        "ap50": 0.2669
+      },
+      {
+        "class": "watermelon",
+        "gt": 76,
+        "tp": 48,
+        "fp": 49,
+        "fn": 28,
+        "precision": 0.4948,
+        "recall": 0.6316,
+        "f1": 0.5549,
+        "ap50": 0.493
+      }
+    ],
+    "macro_precision": 0.5357,
+    "macro_recall": 0.4058,
+    "macro_f1": 0.4519,
+    "map50": 0.3145,
+    "total_gt": 1636,
+    "total_pred": 1106,
+    "experiment": "E0",
+    "note": "基线：默认阈值，单尺度全图",
+    "avg_elapsed_ms": 26.6,
+    "images": 457
+  },
+  {
+    "classes": [
+      {
+        "class": "apple",
+        "gt": 422,
+        "tp": 162,
+        "fp": 155,
+        "fn": 260,
+        "precision": 0.511,
+        "recall": 0.3839,
+        "f1": 0.4384,
+        "ap50": 0.3012
+      },
+      {
+        "class": "banana",
+        "gt": 174,
+        "tp": 82,
+        "fp": 106,
+        "fn": 92,
+        "precision": 0.4362,
+        "recall": 0.4713,
+        "f1": 0.453,
+        "ap50": 0.3439
+      },
+      {
+        "class": "grape",
+        "gt": 366,
+        "tp": 162,
+        "fp": 135,
+        "fn": 204,
+        "precision": 0.5455,
+        "recall": 0.4426,
+        "f1": 0.4887,
+        "ap50": 0.3655
+      },
+      {
+        "class": "orange",
+        "gt": 511,
+        "tp": 189,
+        "fp": 191,
+        "fn": 322,
+        "precision": 0.4974,
+        "recall": 0.3699,
+        "f1": 0.4242,
+        "ap50": 0.2767
+      },
+      {
+        "class": "pineapple",
+        "gt": 87,
+        "tp": 36,
+        "fp": 37,
+        "fn": 51,
+        "precision": 0.4932,
+        "recall": 0.4138,
+        "f1": 0.45,
+        "ap50": 0.3108
+      },
+      {
+        "class": "watermelon",
+        "gt": 76,
+        "tp": 52,
+        "fp": 56,
+        "fn": 24,
+        "precision": 0.4815,
+        "recall": 0.6842,
+        "f1": 0.5652,
+        "ap50": 0.547
+      }
+    ],
+    "macro_precision": 0.4941,
+    "macro_recall": 0.461,
+    "macro_f1": 0.4699,
+    "map50": 0.3575,
+    "total_gt": 1636,
+    "total_pred": 1363,
+    "experiment": "E1",
+    "note": "基线加测试时增强",
+    "avg_elapsed_ms": 26.2,
+    "images": 457
+  },
+  {
+    "classes": [
+      {
+        "class": "apple",
+        "gt": 422,
+        "tp": 165,
+        "fp": 171,
+        "fn": 257,
+        "precision": 0.4911,
+        "recall": 0.391,
+        "f1": 0.4354,
+        "ap50": 0.2934
+      },
+      {
+        "class": "banana",
+        "gt": 174,
+        "tp": 79,
+        "fp": 127,
+        "fn": 95,
+        "precision": 0.3835,
+        "recall": 0.454,
+        "f1": 0.4158,
+        "ap50": 0.3099
+      },
+      {
+        "class": "grape",
+        "gt": 366,
+        "tp": 154,
+        "fp": 137,
+        "fn": 212,
+        "precision": 0.5292,
+        "recall": 0.4208,
+        "f1": 0.4688,
+        "ap50": 0.3458
+      },
+      {
+        "class": "orange",
+        "gt": 511,
+        "tp": 175,
+        "fp": 181,
+        "fn": 336,
+        "precision": 0.4916,
+        "recall": 0.3425,
+        "f1": 0.4037,
+        "ap50": 0.2532
+      },
+      {
+        "class": "pineapple",
+        "gt": 87,
+        "tp": 32,
+        "fp": 36,
+        "fn": 55,
+        "precision": 0.4706,
+        "recall": 0.3678,
+        "f1": 0.4129,
+        "ap50": 0.2793
+      },
+      {
+        "class": "watermelon",
+        "gt": 76,
+        "tp": 51,
+        "fp": 67,
+        "fn": 25,
+        "precision": 0.4322,
+        "recall": 0.6711,
+        "f1": 0.5258,
+        "ap50": 0.5114
+      }
+    ],
+    "macro_precision": 0.4664,
+    "macro_recall": 0.4412,
+    "macro_f1": 0.4437,
+    "map50": 0.3322,
+    "total_gt": 1636,
+    "total_pred": 1375,
+    "experiment": "E4a",
+    "note": "宽松阈值 0.15",
+    "avg_elapsed_ms": 12.9,
+    "images": 457
+  }
+]

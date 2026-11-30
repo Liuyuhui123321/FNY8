@@ -1,0 +1,13 @@
+{
+  "weights": "models/best_v2.pt",
+  "imgsz": 640,
+  "runs": 20,
+  "pytorch_gpu_ms": 17.9,
+  "pytorch_cpu_ms": 61.35,
+  "device": "0",
+  "onnx_path": "models\\best_v2.onnx",
+  "onnxruntime_ms": 27.79,
+  "onnx_provider": "CPUExecutionProvider",
+  "speedup_vs_pytorch_gpu": 0.64,
+  "speedup_vs_pytorch_cpu": 2.21
+}

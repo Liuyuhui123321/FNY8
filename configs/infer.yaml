@@ -1,0 +1,37 @@
+# 推理与估算参数（2.0 版本）
+model: models/best_v2.pt          # 2.0 重训权重（35 轮热启动微调）
+device: 0
+
+# 后处理
+conf: 0.25                        # 平衡档
+conf_strict: 0.40                 # 严格档：减少误报
+conf_loose: 0.15                  # 宽松档：尽量不漏
+iou: 0.60                         # 密集小目标场景适当下调
+max_det: 300
+imgsz: 640
+
+# 分类别置信度阈值（覆盖全局 conf，留空表示沿用全局）
+class_conf:
+  grape: 0.18
+  orange: 0.20
+
+# 推理策略
+strategy: tta                     # fast | tta | wbf_tta | slice（wbf_tta 为多趟TTA+加权框融合）
+slice_size: 640
+slice_overlap: 0.20
+fusion: nms                       # nms | wbf（slice 多视图融合方式）
+
+# 尺寸到重量估算
+weight_mode: relative             # 2.0: absolute|relative|prior；3.0: geometric|geometric_depth
+reference_object: null            # 参考物类型：bank_card | a4 | coin | none
+reference_width_mm: null          # 参考物真实宽度，单位毫米
+ref_pixel_width: null             # 参考物在图中像素宽度
+
+# 中文展示名
+class_names_cn:
+  apple: 苹果
+  banana: 香蕉
+  grape: 葡萄
+  orange: 橙子
+  pineapple: 菠萝
+  watermelon: 西瓜

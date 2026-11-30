@@ -1,0 +1,11 @@
+{
+  "started_at": "2026-11-30T07:50:38.583896",
+  "steps": [
+    {
+      "preset": "base_s",
+      "state": "running",
+      "start": "2026-11-30T07:50:38.585898"
+    }
+  ],
+  "current": "base_s"
+}

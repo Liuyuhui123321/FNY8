@@ -1,0 +1,60 @@
+{
+  "apple": {
+    "n": 200,
+    "mape_pct": 8.36,
+    "mape_median_pct": 6.6,
+    "bias_g": 4.7,
+    "mae_g": 11.8,
+    "coverage95": 1.0,
+    "mean_gt_g": 146.1
+  },
+  "banana": {
+    "n": 200,
+    "mape_pct": 10.46,
+    "mape_median_pct": 9.0,
+    "bias_g": 5.4,
+    "mae_g": 16.2,
+    "coverage95": 1.0,
+    "mean_gt_g": 160.0
+  },
+  "grape": {
+    "n": 200,
+    "mape_pct": 5.74,
+    "mape_median_pct": 4.78,
+    "bias_g": 0.0,
+    "mae_g": 0.1,
+    "coverage95": 1.0,
+    "mean_gt_g": 2.5
+  },
+  "orange": {
+    "n": 200,
+    "mape_pct": 4.74,
+    "mape_median_pct": 3.58,
+    "bias_g": 1.7,
+    "mae_g": 6.3,
+    "coverage95": 1.0,
+    "mean_gt_g": 136.4
+  },
+  "pineapple": {
+    "n": 200,
+    "mape_pct": 10.29,
+    "mape_median_pct": 8.96,
+    "bias_g": 38.0,
+    "mae_g": 147.9,
+    "coverage95": 1.0,
+    "mean_gt_g": 1496.5
+  },
+  "watermelon": {
+    "n": 200,
+    "mape_pct": 6.77,
+    "mape_median_pct": 5.67,
+    "bias_g": 174.0,
+    "mae_g": 391.5,
+    "coverage95": 1.0,
+    "mean_gt_g": 6014.3
+  },
+  "_scenario": {
+    "plane_sigma": null,
+    "tag": "realistic"
+  }
+}

@@ -1,0 +1,34 @@
+# ---- 数据与训练产物（体积大，不入库）----
+data/
+runs/
+weights/
+*.pt
+*.onnx
+*.engine
+*.pth
+
+# ---- 日志与临时文件 ----
+reports/*.log
+reports/chain_run.log
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+*.tmp
+_smoke_*.json
+
+# ---- 环境 ----
+.venv/
+venv/
+.env
+
+# ---- 系统 ----
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- 保留（论文与可复现资产）----
+# docs/figures/  实验图
+# reports/*.json 评估结果
+# samples/       示例图
+# configs/       配置与先验

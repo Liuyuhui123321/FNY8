@@ -1,0 +1,7 @@
+class_name,kcal_100g,protein_100g,carbs_100g,fat_100g,fiber_100g,sugar_100g,vitc_mg_100g,potassium_mg_100g,edible_ratio,portion_g,source,note
+apple,52,0.26,13.81,0.17,2.4,10.39,4.6,107,0.85,182,USDA SR + 中国食物成分表,medium apple with skin; 可食部红富士代表值
+banana,89,1.09,22.84,0.33,2.6,12.23,8.7,358,0.59,118,USDA SR + 中国食物成分表,medium banana; 可食部去皮
+grape,69,0.72,18.10,0.16,0.9,15.48,3.2,191,0.86,150,USDA SR + 中国食物成分表,grapes red/green; 可食部去梗
+orange,47,0.94,11.75,0.12,2.4,9.35,53.2,181,0.74,131,USDA SR + 中国食物成分表,orange raw; 可食部去皮络
+pineapple,50,0.54,13.12,0.12,1.4,9.85,47.8,109,0.68,165,USDA SR + 中国食物成分表,pineapple raw; 可食部去皮冠
+watermelon,30,0.61,7.55,0.15,0.4,6.2,8.1,112,0.59,280,USDA SR + 中国食物成分表,watermelon raw; 可食部去瓜皮

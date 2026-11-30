@@ -1,0 +1,79 @@
+# 水果物理先验（重量估算 3.0 核心参数）
+# 所有数值为文献初值，标注 calibrated=false，需用实测样本标定（见 docs/weight_gt_protocol.md）。
+# density: 整果密度 g/cm^3；shape_factor: 相对理想几何体的体积修正；
+# edible_ratio: 可食部比例（中国食物成分表，苹果取红富士代表值）。
+# 每个参数附 std，用于蒙特卡洛不确定度传播。
+
+apple:
+  shape: ellipsoid
+  density_g_cm3: {mean: 0.85, std: 0.05}     # 苹果略浮于水
+  shape_factor: {mean: 0.96, std: 0.05}
+  depth_axis_ratio: {mean: 0.95, std: 0.06}  # 面外轴≈面内长轴×0.95（扁球）
+  reference_diameter_mm: 75.0
+  diameter_cv: 0.12
+  edible_ratio: {mean: 0.85, std: 0.05}
+  calibrated: false
+
+banana:
+  shape: curved_cylinder
+  density_g_cm3: {mean: 0.97, std: 0.05}
+  shape_factor: {mean: 0.90, std: 0.06}
+  curvature_factor: {mean: 1.12, std: 0.05}  # 弧长≈主轴×1.12
+  taper_factor: {mean: 0.88, std: 0.05}      # 两端渐细修正
+  reference_diameter_mm: 190.0               # 此处指长度（主轴）
+  reference_thickness_mm: 35.0               # 中部厚度（副轴），香蕉细长，副轴不能用主轴比例推算
+  diameter_cv: 0.15
+  edible_ratio: {mean: 0.59, std: 0.04}
+  calibrated: false
+
+grape:
+  shape: bunch
+  density_g_cm3: {mean: 1.08, std: 0.04}
+  shape_factor: {mean: 0.95, std: 0.05}
+  berry_diameter_mm: {mean: 18.0, std: 2.0}
+  bunch_packing: {mean: 0.62, std: 0.06}     # 果串堆积孔隙率修正
+  single_berry_threshold_mm: 30.0            # 小于此尺寸按单粒球体
+  reference_diameter_mm: 18.0
+  diameter_cv: 0.18
+  edible_ratio: {mean: 0.86, std: 0.04}
+  calibrated: false
+
+orange:
+  shape: sphere
+  density_g_cm3: {mean: 1.00, std: 0.05}
+  shape_factor: {mean: 0.97, std: 0.04}
+  reference_diameter_mm: 70.0
+  diameter_cv: 0.10
+  edible_ratio: {mean: 0.74, std: 0.05}
+  calibrated: false
+
+pineapple:
+  shape: cylinder_crown
+  density_g_cm3: {mean: 1.02, std: 0.05}
+  shape_factor: {mean: 0.88, std: 0.06}
+  body_height_ratio: {mean: 0.72, std: 0.06} # 冠芽约占全高 28%
+  reference_diameter_mm: 200.0               # 此处指全高（主轴）
+  reference_thickness_mm: 120.0              # 果身直径（副轴）
+  diameter_cv: 0.14
+  edible_ratio: {mean: 0.68, std: 0.05}
+  calibrated: false
+
+watermelon:
+  shape: ellipsoid
+  density_g_cm3: {mean: 0.96, std: 0.04}
+  shape_factor: {mean: 0.97, std: 0.04}
+  depth_axis_ratio: {mean: 0.92, std: 0.06}
+  reference_diameter_mm: 250.0
+  diameter_cv: 0.15
+  edible_ratio: {mean: 0.59, std: 0.05}
+  calibrated: false
+
+# 全局不确定度参数
+uncertainty:
+  axis_rel_sigma: 0.03        # 分割/检测轴长相对误差
+  aruco_scale_rel_sigma: 0.02 # ArUco 标定尺度相对误差
+  manual_scale_rel_sigma: 0.06
+  depth_transfer_rel_sigma: 0.08  # 单目深度尺度传递额外误差
+  same_plane_rel_sigma: 0.10      # 无深度时假设同平面的额外误差
+  mc_samples: 2000
+  mc_seed: 0

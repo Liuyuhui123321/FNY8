@@ -1,0 +1,7 @@
+class_name,kcal_100g,protein_100g,carbs_100g,fat_100g,portion_g,note
+apple,52,0.26,13.81,0.17,182,USDA medium apple with skin
+banana,89,1.09,22.84,0.33,118,USDA medium banana
+grape,69,0.72,18.10,0.16,150,约一串/一杯葡萄
+orange,47,0.94,11.75,0.12,131,USDA medium orange
+pineapple,50,0.54,13.12,0.12,165,约一杯菠萝块
+watermelon,30,0.61,7.55,0.15,280,约一片西瓜

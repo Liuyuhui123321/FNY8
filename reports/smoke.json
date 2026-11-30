@@ -1,0 +1,82 @@
+[
+  {
+    "classes": [
+      {
+        "class": "apple",
+        "gt": 29,
+        "tp": 2,
+        "fp": 4,
+        "fn": 27,
+        "precision": 0.3333,
+        "recall": 0.069,
+        "f1": 0.1143,
+        "ap50": 0.046
+      },
+      {
+        "class": "banana",
+        "gt": 4,
+        "tp": 1,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1": 0.4,
+        "ap50": 0.25
+      },
+      {
+        "class": "grape",
+        "gt": 15,
+        "tp": 4,
+        "fp": 1,
+        "fn": 11,
+        "precision": 0.8,
+        "recall": 0.2667,
+        "f1": 0.4,
+        "ap50": 0.2533
+      },
+      {
+        "class": "orange",
+        "gt": 27,
+        "tp": 13,
+        "fp": 11,
+        "fn": 14,
+        "precision": 0.5417,
+        "recall": 0.4815,
+        "f1": 0.5098,
+        "ap50": 0.3246
+      },
+      {
+        "class": "pineapple",
+        "gt": 3,
+        "tp": 0,
+        "fp": 1,
+        "fn": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "ap50": 0.0
+      },
+      {
+        "class": "watermelon",
+        "gt": 1,
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.3333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "ap50": 1.0
+      }
+    ],
+    "macro_precision": 0.5014,
+    "macro_recall": 0.3445,
+    "macro_f1": 0.3207,
+    "map50": 0.3123,
+    "total_gt": 79,
+    "total_pred": 40,
+    "experiment": "E0",
+    "note": "基线：默认阈值，单尺度全图",
+    "avg_elapsed_ms": 369.5,
+    "images": 15
+  }
+]

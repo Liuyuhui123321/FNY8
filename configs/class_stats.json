@@ -1,0 +1,56 @@
+{
+  "apple": {
+    "instances": 6070,
+    "median_area_norm": 0.024557,
+    "mean_area_norm": 0.109525,
+    "p25_area_norm": 0.006665,
+    "p75_area_norm": 0.102605,
+    "reference_diameter_mm": 75.0,
+    "calibrated": false
+  },
+  "banana": {
+    "instances": 2971,
+    "median_area_norm": 0.067909,
+    "mean_area_norm": 0.189514,
+    "p25_area_norm": 0.016797,
+    "p75_area_norm": 0.25741,
+    "reference_diameter_mm": 190.0,
+    "calibrated": false
+  },
+  "grape": {
+    "instances": 6027,
+    "median_area_norm": 0.016901,
+    "mean_area_norm": 0.100013,
+    "p25_area_norm": 0.003208,
+    "p75_area_norm": 0.08625,
+    "reference_diameter_mm": 18.0,
+    "calibrated": false
+  },
+  "orange": {
+    "instances": 13938,
+    "median_area_norm": 0.009064,
+    "mean_area_norm": 0.042274,
+    "p25_area_norm": 0.002502,
+    "p75_area_norm": 0.030485,
+    "reference_diameter_mm": 70.0,
+    "calibrated": false
+  },
+  "pineapple": {
+    "instances": 1372,
+    "median_area_norm": 0.07151,
+    "mean_area_norm": 0.190025,
+    "p25_area_norm": 0.02041,
+    "p75_area_norm": 0.273766,
+    "reference_diameter_mm": 200.0,
+    "calibrated": false
+  },
+  "watermelon": {
+    "instances": 1683,
+    "median_area_norm": 0.071954,
+    "mean_area_norm": 0.206165,
+    "p25_area_norm": 0.022633,
+    "p75_area_norm": 0.264166,
+    "reference_diameter_mm": 250.0,
+    "calibrated": false
+  }
+}
